@@ -5444,8 +5444,8 @@ function renderIdentityAuthFields(ident) {
   const isKey = isKeyAuth(ident.auth);
   return `
     <div class="auth-switch detail-switch">
-      <button class="btn ${isKey ? "primary" : ""}" data-action="ident-auth-key">${keySmallIcon()} ${t("Key")}</button>
-      <button class="btn ${!isKey ? "primary" : ""}" data-action="ident-auth-password">${passwordIcon()} ${t("Password")}</button>
+      <button class="btn ${isKey ? "primary" : ""}" data-action="ident-auth-key">${btnIcon(keySmallIcon())}<span>${t("Key")}</span></button>
+      <button class="btn ${!isKey ? "primary" : ""}" data-action="ident-auth-password">${btnIcon(passwordIcon())}<span>${t("Password")}</span></button>
     </div>
     ${
       isKey
@@ -5909,8 +5909,8 @@ function renderHostAuthFields(host) {
   const isKey = isKeyAuth(host.auth);
   return `
     <div class="auth-switch detail-switch">
-      <button class="btn ${isKey ? "primary" : ""}" data-action="auth-key">${keySmallIcon()} ${t("Key")}</button>
-      <button class="btn ${!isKey ? "primary" : ""}" data-action="auth-password">${passwordIcon()} ${t("Password")}</button>
+      <button class="btn ${isKey ? "primary" : ""}" data-action="auth-key">${btnIcon(keySmallIcon())}<span>${t("Key")}</span></button>
+      <button class="btn ${!isKey ? "primary" : ""}" data-action="auth-password">${btnIcon(passwordIcon())}<span>${t("Password")}</span></button>
     </div>
     ${
       isKey
@@ -5926,8 +5926,8 @@ function renderGroupAuthFields(group) {
   const disabled = group.useCredentials ? "" : "disabled";
   return `
     <div class="auth-switch detail-switch">
-      <button class="btn ${isKey ? "primary" : ""}" data-action="group-auth-key" ${disabled}>${keySmallIcon()} ${t("Key")}</button>
-      <button class="btn ${!isKey ? "primary" : ""}" data-action="group-auth-password" ${disabled}>${passwordIcon()} ${t("Password")}</button>
+      <button class="btn ${isKey ? "primary" : ""}" data-action="group-auth-key" ${disabled}>${btnIcon(keySmallIcon())}<span>${t("Key")}</span></button>
+      <button class="btn ${!isKey ? "primary" : ""}" data-action="group-auth-password" ${disabled}>${btnIcon(passwordIcon())}<span>${t("Password")}</span></button>
     </div>
     ${
       isKey

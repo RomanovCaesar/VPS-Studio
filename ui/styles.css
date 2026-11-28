@@ -1728,16 +1728,24 @@ tr:hover td {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   padding-bottom: 10px;
   border-bottom: 1px solid var(--md-sys-color-outline-variant);
   margin-bottom: 8px;
 }
 
+/* In a narrow panel the two speeds stack; a value never breaks mid-way. */
 .net-speeds {
   font-family: "Cascadia Code", "SF Mono", Menlo, monospace;
   font-size: 11px;
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  min-width: 0;
+}
+
+.net-speeds > span {
+  white-space: nowrap;
 }
 
 .tx-color { color: var(--chart-tx); }
