@@ -1,11 +1,11 @@
 #ifndef AppVersion
-  #define AppVersion "0.3.4"
+  #define AppVersion "0.3.5"
 #endif
 #ifndef OutputDir
   #define OutputDir "final\releases"
 #endif
 #ifndef OutputBaseFilename
-  #define OutputBaseFilename "VPS-Studio-v0.3.4-Setup"
+  #define OutputBaseFilename "VPS-Studio-v0.3.5-Setup"
 #endif
 #ifndef SourceExe
   #define SourceExe "final\releases\vps-studio.exe"
